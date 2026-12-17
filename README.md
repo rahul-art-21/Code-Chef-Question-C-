@@ -1,1 +1,3 @@
-# Code-Chef-Question-C-
+# Code-Chef-Question-C++
+
+Here i am solving the locked question on code chef...
